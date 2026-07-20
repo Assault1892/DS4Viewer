@@ -1,0 +1,12 @@
+# macOS system files
+.DS_Store
+
+# Python virtual environment & cache
+.venv/
+__pycache__/
+*.pyc
+
+# Build & distribution artifacts
+*.egg-info/
+dist/
+build/
